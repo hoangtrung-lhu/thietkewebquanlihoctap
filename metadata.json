@@ -1,0 +1,8 @@
+{
+  "name": "Remix Hệ thống Quản lý Học tập",
+  "description": "Dashboard quản lý học tập cá nhân với biểu đồ, lịch học và theo dõi tiến độ.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
